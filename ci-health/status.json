@@ -1,0 +1,1395 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-16T17:38:37+00:00",
+ "repo": "kurtis-b/mlir-aie",
+ "window_days": 14,
+ "critical": [
+  {
+   "file": "buildAndTestRyzenAI.yml",
+   "title": "Linux hardware tests",
+   "every": 24,
+   "legs": true,
+   "why": "lit and IRON tests on npu1 and npu2; the only hardware test of main",
+   "runs": 0,
+   "main": {
+    "passed": 0,
+    "failed": 0,
+    "timed_out": 0,
+    "runner_lost": 0,
+    "no_runner": 0,
+    "cancelled": 0,
+    "rate": null
+   },
+   "latest_main": null,
+   "newest_main": null,
+   "latest_main_jobs": null,
+   "main_runs": [],
+   "pull_requests": {
+    "passed": 0,
+    "failed": 0,
+    "rate": null
+   },
+   "merge_queue": {
+    "passed": 0,
+    "failed": 0,
+    "rate": null
+   },
+   "flaky": {
+    "commits": 0,
+    "flaky": 0,
+    "rate": null
+   },
+   "minutes_median": null,
+   "minutes_p90": null,
+   "queued_median": null
+  },
+  {
+   "file": "buildAndTestRyzenAIWindows.yml",
+   "title": "Windows hardware tests",
+   "every": 24,
+   "legs": true,
+   "why": "the same on a Windows Strix Halo machine",
+   "runs": 0,
+   "main": {
+    "passed": 0,
+    "failed": 0,
+    "timed_out": 0,
+    "runner_lost": 0,
+    "no_runner": 0,
+    "cancelled": 0,
+    "rate": null
+   },
+   "latest_main": null,
+   "newest_main": null,
+   "latest_main_jobs": null,
+   "main_runs": [],
+   "pull_requests": {
+    "passed": 0,
+    "failed": 0,
+    "rate": null
+   },
+   "merge_queue": {
+    "passed": 0,
+    "failed": 0,
+    "rate": null
+   },
+   "flaky": {
+    "commits": 0,
+    "flaky": 0,
+    "rate": null
+   },
+   "minutes_median": null,
+   "minutes_p90": null,
+   "queued_median": null
+  },
+  {
+   "file": "buildAndTestMulti.yml",
+   "title": "Compile across platforms",
+   "every": 24,
+   "legs": false,
+   "why": "compilers, assertions and RTTI on Linux and Windows",
+   "runs": 0,
+   "main": {
+    "passed": 0,
+    "failed": 0,
+    "timed_out": 0,
+    "runner_lost": 0,
+    "no_runner": 0,
+    "cancelled": 0,
+    "rate": null
+   },
+   "latest_main": null,
+   "newest_main": null,
+   "latest_main_jobs": null,
+   "main_runs": [],
+   "pull_requests": {
+    "passed": 0,
+    "failed": 0,
+    "rate": null
+   },
+   "merge_queue": {
+    "passed": 0,
+    "failed": 0,
+    "rate": null
+   },
+   "flaky": {
+    "commits": 0,
+    "flaky": 0,
+    "rate": null
+   },
+   "minutes_median": null,
+   "minutes_p90": null,
+   "queued_median": null
+  },
+  {
+   "file": "buildAndTestPythons.yml",
+   "title": "Python versions",
+   "every": 24,
+   "legs": false,
+   "why": "the tests on each supported Python",
+   "runs": 0,
+   "main": {
+    "passed": 0,
+    "failed": 0,
+    "timed_out": 0,
+    "runner_lost": 0,
+    "no_runner": 0,
+    "cancelled": 0,
+    "rate": null
+   },
+   "latest_main": null,
+   "newest_main": null,
+   "latest_main_jobs": null,
+   "main_runs": [],
+   "pull_requests": {
+    "passed": 0,
+    "failed": 0,
+    "rate": null
+   },
+   "merge_queue": {
+    "passed": 0,
+    "failed": 0,
+    "rate": null
+   },
+   "flaky": {
+    "commits": 0,
+    "flaky": 0,
+    "rate": null
+   },
+   "minutes_median": null,
+   "minutes_p90": null,
+   "queued_median": null
+  },
+  {
+   "file": "lintAndFormat.yml",
+   "title": "Lint and format",
+   "every": 24,
+   "legs": false,
+   "why": "clang-tidy, pyright and the docs checks",
+   "runs": 0,
+   "main": {
+    "passed": 0,
+    "failed": 0,
+    "timed_out": 0,
+    "runner_lost": 0,
+    "no_runner": 0,
+    "cancelled": 0,
+    "rate": null
+   },
+   "latest_main": null,
+   "newest_main": null,
+   "latest_main_jobs": null,
+   "main_runs": [],
+   "pull_requests": {
+    "passed": 0,
+    "failed": 0,
+    "rate": null
+   },
+   "merge_queue": {
+    "passed": 0,
+    "failed": 0,
+    "rate": null
+   },
+   "flaky": {
+    "commits": 0,
+    "flaky": 0,
+    "rate": null
+   },
+   "minutes_median": null,
+   "minutes_p90": null,
+   "queued_median": null
+  }
+ ],
+ "merge_time": {
+  "merged": 0,
+  "hours_median": null,
+  "hours_p90": null,
+  "open": 1,
+  "open_drafts": 0,
+  "open_over_30_days": 1
+ },
+ "workflows": [
+  {
+   "file": "nightlyKernelChecks.yml",
+   "title": "Kernel checks",
+   "every": 24,
+   "legs": true,
+   "why": "the Kernels section's numbers; a leg that found no runner publishes nothing",
+   "runs": [
+    {
+     "id": 49846628592,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49846628592",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-16T16:29:26Z",
+     "run_started_at": "2026-12-16T16:29:26Z",
+     "updated_at": "2026-12-16T16:29:30Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Nightly Kernel Checks on Ryzen AI",
+     "attempt": 1
+    }
+   ],
+   "jobs": [
+    {
+     "name": "runners / pick",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49846628592/job/153594317460",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-16T16:29:27Z",
+     "started_at": "2026-12-16T16:29:29Z",
+     "runner": "GitHub Actions 1000029216"
+    }
+   ]
+  },
+  {
+   "file": "nightlyComponentChecks.yml",
+   "title": "Placement and performance checks",
+   "every": 24,
+   "legs": true,
+   "why": "the Performance and Placement sections' numbers",
+   "runs": [
+    {
+     "id": 49859418831,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49859418831",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-16T17:27:57Z",
+     "run_started_at": "2026-12-16T17:27:57Z",
+     "updated_at": "2026-12-16T17:28:00Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Nightly Component Checks",
+     "attempt": 1
+    }
+   ],
+   "jobs": [
+    {
+     "name": "SA placer seed sweep (CPU-only)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49859418831/job/153639855162",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-16T17:27:57Z",
+     "started_at": "2026-12-16T17:27:59Z",
+     "runner": "GitHub Actions 1000029217"
+    },
+    {
+     "name": "runners / pick",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49859418831/job/153639855765",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-16T17:27:57Z",
+     "started_at": "2026-12-16T17:28:00Z",
+     "runner": "GitHub Actions 1000029218"
+    }
+   ]
+  },
+  {
+   "file": "modelBasedTests.yml",
+   "title": "Model-based tests",
+   "every": 24,
+   "legs": true,
+   "why": "the buffer allocator and the packet router against their models at many times check-aie's scale; the Routing and Placement sections' numbers",
+   "runs": [],
+   "jobs": null
+  },
+  {
+   "file": "buildRyzenWheels.yml",
+   "title": "Ryzen AI wheels",
+   "every": 24,
+   "legs": true,
+   "why": "refreshes the latest-wheels releases users install from",
+   "runs": [
+    {
+     "id": 30687779939,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:36Z",
+     "run_started_at": "2026-08-01T06:27:36Z",
+     "updated_at": "2026-12-12T18:44:37Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 30610441071,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30610441071",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-31T06:42:10Z",
+     "run_started_at": "2026-07-31T06:42:10Z",
+     "updated_at": "2026-12-12T15:41:02Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 30519556749,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30519556749",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-30T06:26:01Z",
+     "run_started_at": "2026-07-30T06:26:01Z",
+     "updated_at": "2026-12-12T12:06:19Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 30428326503,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30428326503",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-29T06:29:27Z",
+     "run_started_at": "2026-07-29T06:29:27Z",
+     "updated_at": "2026-12-12T08:34:53Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 30334757412,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30334757412",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-28T06:25:28Z",
+     "run_started_at": "2026-07-28T06:25:28Z",
+     "updated_at": "2026-12-12T04:49:25Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 30246322625,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30246322625",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-27T07:29:14Z",
+     "run_started_at": "2026-07-27T07:29:14Z",
+     "updated_at": "2026-12-12T01:18:54Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 30191302971,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30191302971",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-26T06:35:10Z",
+     "run_started_at": "2026-07-26T06:35:10Z",
+     "updated_at": "2026-12-11T23:18:01Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 30147222840,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30147222840",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-25T06:16:39Z",
+     "run_started_at": "2026-07-25T06:16:39Z",
+     "updated_at": "2026-12-11T20:57:24Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 30072182189,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30072182189",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-24T06:24:38Z",
+     "run_started_at": "2026-07-24T06:24:38Z",
+     "updated_at": "2026-12-11T12:39:18Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 29985166089,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29985166089",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-23T06:28:53Z",
+     "run_started_at": "2026-07-23T06:28:53Z",
+     "updated_at": "2026-12-11T05:01:00Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 29896761608,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29896761608",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-22T06:26:24Z",
+     "run_started_at": "2026-07-22T06:26:24Z",
+     "updated_at": "2026-12-10T23:15:24Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 29807035476,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29807035476",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-21T06:26:43Z",
+     "run_started_at": "2026-07-21T06:26:43Z",
+     "updated_at": "2026-12-10T06:51:25Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    }
+   ],
+   "jobs": [
+    {
+     "name": "Build and upload mlir_aie wheels (Windows) (3.12, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893122",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022075",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (Windows) (3.11, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893128",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022076",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (Windows) (3.14, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893142",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022077",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (Windows) (3.12, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893143",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:43Z",
+     "runner": "GitHub Actions 1000022084",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (Windows) (3.11, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893145",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022081",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (Windows) (3.10, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893147",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022079",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (Windows) (3.13, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893155",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022085",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (3.14, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893156",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022080",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (3.10, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893157",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022088",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (Windows) (3.10, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893159",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022083",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (3.11, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893161",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:40Z",
+     "runner": "GitHub Actions 1000022086",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (3.13, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893168",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022091",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (Windows) (3.13, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893172",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:42Z",
+     "runner": "GitHub Actions 1000022078",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (Windows) (3.14, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893175",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022082",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (3.10, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893177",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:45Z",
+     "runner": "GitHub Actions 1000022089",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (3.11, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893179",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022090",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (3.14, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893186",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:40Z",
+     "runner": "GitHub Actions 1000022087",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (3.12, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893196",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022092",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (3.12, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893199",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022093",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build and upload mlir_aie wheels (3.13, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91336893205",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:27:37Z",
+     "started_at": "2026-08-01T06:27:39Z",
+     "runner": "GitHub Actions 1000022094",
+     "outcome": "failed"
+    },
+    {
+     "name": "Publish wheels",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939/job/91339156812",
+     "status": "completed",
+     "conclusion": "skipped",
+     "created_at": "2026-08-01T06:52:58Z",
+     "started_at": "2026-08-01T06:52:58Z",
+     "runner": null,
+     "outcome": "passed"
+    }
+   ]
+  },
+  {
+   "file": "mlirDistro.yml",
+   "title": "MLIR distro from LLVM head",
+   "every": 4,
+   "why": "early warning that upstream LLVM broke the build",
+   "runs": [
+    {
+     "id": 30650823666,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30650823666",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-31T17:21:09Z",
+     "run_started_at": "2026-07-31T17:21:09Z",
+     "updated_at": "2026-12-12T18:00:40Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30635802899,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30635802899",
+     "status": "completed",
+     "conclusion": "cancelled",
+     "created_at": "2026-07-31T13:46:18Z",
+     "run_started_at": "2026-07-31T13:46:18Z",
+     "updated_at": "2026-12-12T17:20:14Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30623745110,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30623745110",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-31T10:29:53Z",
+     "run_started_at": "2026-07-31T10:29:53Z",
+     "updated_at": "2026-12-12T17:21:22Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30610200281,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30610200281",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-31T06:37:22Z",
+     "run_started_at": "2026-07-31T06:37:22Z",
+     "updated_at": "2026-12-12T16:34:57Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30598028981,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30598028981",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-31T02:04:40Z",
+     "run_started_at": "2026-07-31T02:04:40Z",
+     "updated_at": "2026-12-12T15:55:02Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30581467460,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30581467460",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-30T20:58:21Z",
+     "run_started_at": "2026-07-30T20:58:21Z",
+     "updated_at": "2026-12-12T15:29:52Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30565307530,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30565307530",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-30T17:17:21Z",
+     "run_started_at": "2026-07-30T17:17:21Z",
+     "updated_at": "2026-12-12T15:07:51Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30548089012,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30548089012",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-30T13:41:34Z",
+     "run_started_at": "2026-07-30T13:41:34Z",
+     "updated_at": "2026-12-12T14:29:19Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30534004999,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30534004999",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-30T10:15:57Z",
+     "run_started_at": "2026-07-30T10:15:57Z",
+     "updated_at": "2026-12-12T13:45:53Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30519263556,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30519263556",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-30T06:20:20Z",
+     "run_started_at": "2026-07-30T06:20:20Z",
+     "updated_at": "2026-12-12T12:58:36Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30506609993,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30506609993",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-30T01:46:57Z",
+     "run_started_at": "2026-07-30T01:46:57Z",
+     "updated_at": "2026-12-12T12:19:26Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 30489603200,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30489603200",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-29T20:44:03Z",
+     "run_started_at": "2026-07-29T20:44:03Z",
+     "updated_at": "2026-12-12T11:49:33Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "MLIR Distro",
+     "attempt": 1
+    }
+   ],
+   "jobs": null
+  },
+  {
+   "file": "pruneReleaseAssets.yml",
+   "title": "Prune release assets",
+   "every": 24,
+   "why": "keeps dev-wheels under 1,000 assets; when it stops, PR wheel uploads fail",
+   "runs": [
+    {
+     "id": 30688150591,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30688150591",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T06:39:19Z",
+     "run_started_at": "2026-08-01T06:39:19Z",
+     "updated_at": "2026-12-12T18:43:39Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 30612022989,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30612022989",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-31T07:12:03Z",
+     "run_started_at": "2026-07-31T07:12:03Z",
+     "updated_at": "2026-12-12T15:41:33Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 30520263232,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30520263232",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-30T06:39:14Z",
+     "run_started_at": "2026-07-30T06:39:14Z",
+     "updated_at": "2026-12-12T12:05:09Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 30429082820,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30429082820",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-29T06:43:04Z",
+     "run_started_at": "2026-07-29T06:43:04Z",
+     "updated_at": "2026-12-12T08:33:27Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 30335485370,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30335485370",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-28T06:38:27Z",
+     "run_started_at": "2026-07-28T06:38:27Z",
+     "updated_at": "2026-12-12T04:47:56Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 30247451423,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30247451423",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-27T07:47:54Z",
+     "run_started_at": "2026-07-27T07:47:54Z",
+     "updated_at": "2026-12-12T01:18:01Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 30191638927,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30191638927",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-26T06:46:58Z",
+     "run_started_at": "2026-07-26T06:46:58Z",
+     "updated_at": "2026-12-11T23:16:59Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 30147524597,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30147524597",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-25T06:27:22Z",
+     "run_started_at": "2026-07-25T06:27:22Z",
+     "updated_at": "2026-12-11T20:56:02Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 30072834657,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30072834657",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-24T06:37:43Z",
+     "run_started_at": "2026-07-24T06:37:43Z",
+     "updated_at": "2026-12-11T12:36:28Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 29985670425,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29985670425",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-23T06:38:22Z",
+     "run_started_at": "2026-07-23T06:38:22Z",
+     "updated_at": "2026-12-11T04:58:29Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 29897527649,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29897527649",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-22T06:40:45Z",
+     "run_started_at": "2026-07-22T06:40:45Z",
+     "updated_at": "2026-12-10T23:13:32Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
+    {
+     "id": 29807716014,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29807716014",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-21T06:39:39Z",
+     "run_started_at": "2026-07-21T06:39:39Z",
+     "updated_at": "2026-12-10T06:49:16Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Prune release assets",
+     "attempt": 1
+    }
+   ],
+   "jobs": null
+  },
+  {
+   "file": "buildAndTestRyzenAISw.yml",
+   "title": "Ryzen AI Software build",
+   "every": 24,
+   "why": "the Docker build against Ryzen AI Software",
+   "runs": [
+    {
+     "id": 30682017806,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30682017806",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T03:27:09Z",
+     "run_started_at": "2026-08-01T03:27:09Z",
+     "updated_at": "2026-12-12T18:31:49Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 30601646210,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30601646210",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-31T03:28:05Z",
+     "run_started_at": "2026-07-31T03:28:05Z",
+     "updated_at": "2026-12-12T15:20:17Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 30509315426,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30509315426",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-30T02:45:15Z",
+     "run_started_at": "2026-07-30T02:45:15Z",
+     "updated_at": "2026-12-12T11:42:57Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 30418960728,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30418960728",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-29T03:12:47Z",
+     "run_started_at": "2026-07-29T03:12:47Z",
+     "updated_at": "2026-12-12T08:11:58Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 30324384823,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30324384823",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-28T02:53:23Z",
+     "run_started_at": "2026-07-28T02:53:23Z",
+     "updated_at": "2026-12-12T04:24:53Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 30235029145,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30235029145",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-27T03:37:03Z",
+     "run_started_at": "2026-07-27T03:37:03Z",
+     "updated_at": "2026-12-12T00:52:48Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 30186234408,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30186234408",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-26T03:29:01Z",
+     "run_started_at": "2026-07-26T03:29:01Z",
+     "updated_at": "2026-12-11T23:03:02Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 30141908386,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30141908386",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-25T03:14:57Z",
+     "run_started_at": "2026-07-25T03:14:57Z",
+     "updated_at": "2026-12-11T20:32:33Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 30063808458,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30063808458",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-24T03:16:25Z",
+     "run_started_at": "2026-07-24T03:16:25Z",
+     "updated_at": "2026-12-11T11:53:27Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 29976838383,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29976838383",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-23T03:22:40Z",
+     "run_started_at": "2026-07-23T03:22:40Z",
+     "updated_at": "2026-12-11T04:32:20Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 29887997633,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29887997633",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-22T03:15:50Z",
+     "run_started_at": "2026-07-22T03:15:50Z",
+     "updated_at": "2026-12-10T22:23:58Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
+     "id": 29798147475,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29798147475",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-21T03:17:39Z",
+     "run_started_at": "2026-07-21T03:17:39Z",
+     "updated_at": "2026-12-10T06:20:21Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    }
+   ],
+   "jobs": null
+  },
+  {
+   "file": "nightlyCodeHealth.yml",
+   "title": "Code health",
+   "every": 24,
+   "legs": true,
+   "why": "coverage, check-aie under ASan, UBSan and TSan, CodeQL C++ and clang-tidy over every file: the Code health section's numbers",
+   "runs": [],
+   "jobs": null
+  },
+  {
+   "file": "update-llvm.yml",
+   "title": "LLVM bump",
+   "every": 384,
+   "why": "opens the LLVM bump pull request on the 1st and 15th",
+   "runs": [
+    {
+     "id": 30691018996,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30691018996",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-08-01T08:04:28Z",
+     "run_started_at": "2026-08-01T08:04:28Z",
+     "updated_at": "2026-12-12T18:49:46Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Update LLVM Version",
+     "attempt": 1
+    },
+    {
+     "id": 29398730560,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29398730560",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-15T07:51:08Z",
+     "run_started_at": "2026-07-15T07:51:08Z",
+     "updated_at": "2026-12-09T04:53:35Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Update LLVM Version",
+     "attempt": 1
+    },
+    {
+     "id": 28507714165,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/28507714165",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-07-01T09:29:45Z",
+     "run_started_at": "2026-07-01T09:29:45Z",
+     "updated_at": "2026-12-07T09:36:48Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Update LLVM Version",
+     "attempt": 1
+    },
+    {
+     "id": 27544033767,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/27544033767",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-06-15T11:46:47Z",
+     "run_started_at": "2026-06-15T11:46:47Z",
+     "updated_at": "2026-12-06T10:05:40Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Update LLVM Version",
+     "attempt": 1
+    },
+    {
+     "id": 26751273466,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/26751273466",
+     "status": "completed",
+     "conclusion": "cancelled",
+     "created_at": "2026-06-01T11:09:58Z",
+     "run_started_at": "2026-06-01T11:09:58Z",
+     "updated_at": "2026-12-05T16:09:26Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Update LLVM Version",
+     "attempt": 1
+    },
+    {
+     "id": 25908581934,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/25908581934",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-05-15T08:38:54Z",
+     "run_started_at": "2026-05-15T08:38:54Z",
+     "updated_at": "2026-12-04T12:04:01Z",
+     "head_sha": "29eae2a52e20a77544b95d363677e6be9e9131b8",
+     "title": "Update LLVM Version",
+     "attempt": 1
+    },
+    {
+     "id": 25207407373,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/25207407373",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-05-01T08:02:12Z",
+     "run_started_at": "2026-05-01T08:02:12Z",
+     "updated_at": "2026-12-01T05:34:53Z",
+     "head_sha": "a38a925ea394e5508ab9aacbd9d4150636aad5d6",
+     "title": "Update LLVM Version",
+     "attempt": 1
+    },
+    {
+     "id": 24441692625,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/24441692625",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-04-15T07:19:43Z",
+     "run_started_at": "2026-04-15T07:19:43Z",
+     "updated_at": "2026-11-29T09:31:44Z",
+     "head_sha": "a38a925ea394e5508ab9aacbd9d4150636aad5d6",
+     "title": "Update LLVM Version",
+     "attempt": 1
+    },
+    {
+     "id": 23836547988,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/23836547988",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-04-01T07:09:32Z",
+     "run_started_at": "2026-04-01T07:09:32Z",
+     "updated_at": "2026-11-28T08:55:51Z",
+     "head_sha": "a38a925ea394e5508ab9aacbd9d4150636aad5d6",
+     "title": "Update LLVM Version",
+     "attempt": 1
+    },
+    {
+     "id": 23105235078,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/23105235078",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-03-15T06:44:43Z",
+     "run_started_at": "2026-03-15T06:44:43Z",
+     "updated_at": "2026-11-25T08:17:24Z",
+     "head_sha": "5eeb3fa4a6569bd994261e4319d4a1e8f1caf668",
+     "title": "Update LLVM Version",
+     "attempt": 1
+    }
+   ],
+   "jobs": null
+  },
+  {
+   "file": "update-peano.yml",
+   "title": "Peano bump",
+   "every": 168,
+   "why": "opens the Peano bump pull request each Monday",
+   "runs": [],
+   "jobs": null
+  },
+  {
+   "file": "scorecard.yml",
+   "title": "OpenSSF Scorecard",
+   "every": 168,
+   "why": "the supply-chain scan, to the Security tab",
+   "runs": [
+    {
+     "id": 30899330824,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30899330824",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-08-04T10:07:41Z",
+     "run_started_at": "2026-08-04T10:07:41Z",
+     "updated_at": "2026-12-13T02:09:00Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
+     "id": 30349214788,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30349214788",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-28T10:03:39Z",
+     "run_started_at": "2026-07-28T10:03:39Z",
+     "updated_at": "2026-12-12T05:20:28Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
+     "id": 29820455783,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29820455783",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-21T09:59:23Z",
+     "run_started_at": "2026-07-21T09:59:23Z",
+     "updated_at": "2026-12-10T07:52:00Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
+     "id": 29321534338,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29321534338",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-14T09:23:24Z",
+     "run_started_at": "2026-07-14T09:23:24Z",
+     "updated_at": "2026-12-09T03:00:22Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
+     "id": 28859888439,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/28859888439",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-07-07T10:37:02Z",
+     "run_started_at": "2026-07-07T10:37:02Z",
+     "updated_at": "2026-12-08T04:57:25Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
+     "id": 28438458481,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/28438458481",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-06-30T10:42:19Z",
+     "run_started_at": "2026-06-30T10:42:19Z",
+     "updated_at": "2026-12-07T07:06:40Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
+     "id": 28020635040,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/28020635040",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-06-23T10:46:04Z",
+     "run_started_at": "2026-06-23T10:46:04Z",
+     "updated_at": "2026-12-06T20:59:48Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
+     "id": 27617375154,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/27617375154",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-06-16T12:26:01Z",
+     "run_started_at": "2026-06-16T12:26:01Z",
+     "updated_at": "2026-12-06T11:44:50Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
+     "id": 27200848304,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/27200848304",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-06-09T10:45:00Z",
+     "run_started_at": "2026-06-09T10:45:00Z",
+     "updated_at": "2026-12-06T02:24:28Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
+     "id": 26817724945,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/26817724945",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-06-02T11:48:37Z",
+     "run_started_at": "2026-06-02T11:48:37Z",
+     "updated_at": "2026-12-05T17:30:21Z",
+     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    }
+   ],
+   "jobs": null
+  }
+ ],
+ "runners": []
+}
