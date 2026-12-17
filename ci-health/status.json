@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T00:38:46+00:00",
+ "generated_at": "2026-12-17T06:41:34+00:00",
  "repo": "kurtis-b/mlir-aie",
  "window_days": 14,
  "critical": [
@@ -10,7 +10,7 @@
    "every": 24,
    "legs": true,
    "why": "lit and IRON tests on npu1 and npu2; the only hardware test of main",
-   "runs": 0,
+   "runs": 1,
    "main": {
     "passed": 0,
     "failed": 0,
@@ -21,7 +21,18 @@
     "rate": null
    },
    "latest_main": null,
-   "newest_main": null,
+   "newest_main": {
+    "id": 49982433686,
+    "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49982433686",
+    "status": "queued",
+    "conclusion": null,
+    "created_at": "2026-12-17T05:17:15Z",
+    "run_started_at": "2026-12-17T05:17:15Z",
+    "updated_at": "2026-12-17T05:17:15Z",
+    "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+    "title": "Build and Test with AIE tools on Ryzen AI",
+    "attempt": 1
+   },
    "latest_main_jobs": null,
    "main_runs": [],
    "pull_requests": {
@@ -49,7 +60,7 @@
    "every": 24,
    "legs": true,
    "why": "the same on a Windows Strix Halo machine",
-   "runs": 0,
+   "runs": 1,
    "main": {
     "passed": 0,
     "failed": 0,
@@ -60,7 +71,18 @@
     "rate": null
    },
    "latest_main": null,
-   "newest_main": null,
+   "newest_main": {
+    "id": 49977519167,
+    "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49977519167",
+    "status": "queued",
+    "conclusion": null,
+    "created_at": "2026-12-17T04:40:22Z",
+    "run_started_at": "2026-12-17T04:40:22Z",
+    "updated_at": "2026-12-17T04:40:22Z",
+    "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+    "title": "Build and Test with AIE tools on Ryzen AI (Windows)",
+    "attempt": 1
+   },
    "latest_main_jobs": null,
    "main_runs": [],
    "pull_requests": {
@@ -88,20 +110,65 @@
    "every": 24,
    "legs": false,
    "why": "compilers, assertions and RTTI on Linux and Windows",
-   "runs": 0,
+   "runs": 1,
    "main": {
-    "passed": 0,
+    "passed": 1,
     "failed": 0,
     "timed_out": 0,
     "runner_lost": 0,
     "no_runner": 0,
     "cancelled": 0,
-    "rate": null
+    "rate": 1.0
    },
-   "latest_main": null,
-   "newest_main": null,
+   "latest_main": {
+    "id": 49976382475,
+    "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49976382475",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T04:31:46Z",
+    "run_started_at": "2026-12-17T04:31:46Z",
+    "updated_at": "2026-12-17T05:03:20Z",
+    "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+    "title": "Compile across platforms",
+    "attempt": 1,
+    "outcome": "passed",
+    "waited": 0.4,
+    "took": 31.5,
+    "runners": [],
+    "runners_version": 2
+   },
+   "newest_main": {
+    "id": 49976382475,
+    "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49976382475",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T04:31:46Z",
+    "run_started_at": "2026-12-17T04:31:46Z",
+    "updated_at": "2026-12-17T05:03:20Z",
+    "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+    "title": "Compile across platforms",
+    "attempt": 1
+   },
    "latest_main_jobs": null,
-   "main_runs": [],
+   "main_runs": [
+    {
+     "id": 49976382475,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49976382475",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-17T04:31:46Z",
+     "run_started_at": "2026-12-17T04:31:46Z",
+     "updated_at": "2026-12-17T05:03:20Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Compile across platforms",
+     "attempt": 1,
+     "outcome": "passed",
+     "waited": 0.4,
+     "took": 31.5,
+     "runners": [],
+     "runners_version": 2
+    }
+   ],
    "pull_requests": {
     "passed": 0,
     "failed": 0,
@@ -117,9 +184,9 @@
     "flaky": 0,
     "rate": null
    },
-   "minutes_median": null,
-   "minutes_p90": null,
-   "queued_median": null
+   "minutes_median": 31.5,
+   "minutes_p90": 31.5,
+   "queued_median": 0.4
   },
   {
    "file": "buildAndTestPythons.yml",
@@ -127,20 +194,65 @@
    "every": 24,
    "legs": false,
    "why": "the tests on each supported Python",
-   "runs": 0,
+   "runs": 1,
    "main": {
-    "passed": 0,
+    "passed": 1,
     "failed": 0,
     "timed_out": 0,
     "runner_lost": 0,
     "no_runner": 0,
     "cancelled": 0,
-    "rate": null
+    "rate": 1.0
    },
-   "latest_main": null,
-   "newest_main": null,
+   "latest_main": {
+    "id": 49969873348,
+    "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49969873348",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T03:42:49Z",
+    "run_started_at": "2026-12-17T03:42:49Z",
+    "updated_at": "2026-12-17T04:23:19Z",
+    "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+    "title": "Build and Test across Python versions",
+    "attempt": 1,
+    "outcome": "passed",
+    "waited": 0.1,
+    "took": 40.5,
+    "runners": [],
+    "runners_version": 2
+   },
+   "newest_main": {
+    "id": 49969873348,
+    "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49969873348",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T03:42:49Z",
+    "run_started_at": "2026-12-17T03:42:49Z",
+    "updated_at": "2026-12-17T04:23:19Z",
+    "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+    "title": "Build and Test across Python versions",
+    "attempt": 1
+   },
    "latest_main_jobs": null,
-   "main_runs": [],
+   "main_runs": [
+    {
+     "id": 49969873348,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49969873348",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-17T03:42:49Z",
+     "run_started_at": "2026-12-17T03:42:49Z",
+     "updated_at": "2026-12-17T04:23:19Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Build and Test across Python versions",
+     "attempt": 1,
+     "outcome": "passed",
+     "waited": 0.1,
+     "took": 40.5,
+     "runners": [],
+     "runners_version": 2
+    }
+   ],
    "pull_requests": {
     "passed": 0,
     "failed": 0,
@@ -156,9 +268,9 @@
     "flaky": 0,
     "rate": null
    },
-   "minutes_median": null,
-   "minutes_p90": null,
-   "queued_median": null
+   "minutes_median": 40.5,
+   "minutes_p90": 40.5,
+   "queued_median": 0.1
   },
   {
    "file": "lintAndFormat.yml",
@@ -999,6 +1111,18 @@
    "why": "the Docker build against Ryzen AI Software",
    "runs": [
     {
+     "id": 49971400705,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49971400705",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-17T03:54:27Z",
+     "run_started_at": "2026-12-17T03:54:27Z",
+     "updated_at": "2026-12-17T03:56:18Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
      "id": 30682017806,
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30682017806",
      "status": "completed",
@@ -1126,18 +1250,6 @@
      "created_at": "2026-07-22T03:15:50Z",
      "run_started_at": "2026-07-22T03:15:50Z",
      "updated_at": "2026-12-10T22:23:58Z",
-     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
-     "title": "Build and Test with Ryzen AI Sofware",
-     "attempt": 1
-    },
-    {
-     "id": 29798147475,
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/29798147475",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-07-21T03:17:39Z",
-     "run_started_at": "2026-07-21T03:17:39Z",
-     "updated_at": "2026-12-10T06:20:21Z",
      "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
      "title": "Build and Test with Ryzen AI Sofware",
      "attempt": 1
