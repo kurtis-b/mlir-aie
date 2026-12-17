@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "target": "router",
+ "metrics": [
+  "amsels_per_design",
+  "failed_mutations",
+  "failed_properties",
+  "hop_ratio",
+  "illegal",
+  "ms_per_design",
+  "strict_misses",
+  "survived_corruptions",
+  "unrouted"
+ ],
+ "runs": [
+  {
+   "schema": 1,
+   "target": "router",
+   "id": "50026291346",
+   "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50026291346",
+   "date": "2026-12-17T09:58:59+00:00",
+   "commit": {
+    "id": "452743a4b56983aae54a3bc040a1e229ba21165d",
+    "url": "https://github.com/Xilinx/mlir-aie/commit/452743a4b56983aae54a3bc040a1e229ba21165d",
+    "message": "[AIEX] Name the parameter in the offset-multiple remark, not print it (#4213)",
+    "timestamp": "2026-12-16T00:56:28Z"
+   },
+   "event": "schedule",
+   "pmode": null,
+   "device": "Intel(R) Xeon(R) 6975P-C",
+   "device_raw": null,
+   "provenance": {
+    "commit": "452743a4b5",
+    "cpu": "Intel(R) Xeon(R) 6975P-C"
+   },
+   "sane": true,
+   "published": true,
+   "n_rows": 27,
+   "exitstatus": 0,
+   "failed": [],
+   "truncated": []
+  }
+ ]
+}
