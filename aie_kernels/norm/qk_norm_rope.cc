@@ -27,7 +27,7 @@ using v64 = ::aie::vector<bfloat16, 2 * L>;
 using acc32 = ::aie::accum<accfloat, L>;
 using acc64 = ::aie::accum<accfloat, 2 * L>;
 
-// The bf16 below an accumulator's own rounding: a + lo is a to 16 bits.
+// The bf16 below an accumulator's own rounding: hi + lo is a to 16 bits.
 template <unsigned N>
 inline ::aie::vector<bfloat16, N> low_limb(const ::aie::accum<accfloat, N> &a,
                                            ::aie::vector<bfloat16, N> hi) {
