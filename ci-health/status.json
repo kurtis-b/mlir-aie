@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T12:49:33+00:00",
+ "generated_at": "2026-12-19T21:43:57+00:00",
  "repo": "kurtis-b/mlir-aie",
  "window_days": 14,
  "critical": [
@@ -573,11 +573,11 @@
     {
      "id": 50480499561,
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50480499561",
-     "status": "in_progress",
+     "status": "pending",
      "conclusion": null,
      "created_at": "2026-12-19T11:14:08Z",
      "run_started_at": "2026-12-19T11:14:08Z",
-     "updated_at": "2026-12-19T11:14:15Z",
+     "updated_at": "2026-12-19T15:14:35Z",
      "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
@@ -597,11 +597,11 @@
     {
      "id": 50048820589,
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50048820589",
-     "status": "queued",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "cancelled",
      "created_at": "2026-12-17T12:05:59Z",
      "run_started_at": "2026-12-17T12:05:59Z",
-     "updated_at": "2026-12-18T20:31:39Z",
+     "updated_at": "2026-12-19T20:31:21Z",
      "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
@@ -623,11 +623,30 @@
     {
      "name": "runners / pick",
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50480499561/job/155761313946",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-19T11:14:09Z",
      "started_at": "2026-12-19T11:14:15Z",
-     "runner": "GitHub Actions 1000029421"
+     "runner": "GitHub Actions 1000029421",
+     "outcome": "passed"
+    },
+    {
+     "name": "Kernel checks (aie2-4col)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50480499561/job/155832046102",
+     "status": "queued",
+     "conclusion": null,
+     "created_at": "2026-12-19T15:14:35Z",
+     "started_at": "2026-12-19T15:14:35Z",
+     "runner": ""
+    },
+    {
+     "name": "Kernel checks (aie2p-8col)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50480499561/job/155832046334",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-19T15:14:35Z",
+     "started_at": "2026-12-19T15:14:35Z",
+     "runner": null
     }
    ]
   },
@@ -641,11 +660,11 @@
     {
      "id": 50488318629,
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50488318629",
-     "status": "in_progress",
+     "status": "pending",
      "conclusion": null,
      "created_at": "2026-12-19T12:38:03Z",
      "run_started_at": "2026-12-19T12:38:03Z",
-     "updated_at": "2026-12-19T12:38:10Z",
+     "updated_at": "2026-12-19T16:39:03Z",
      "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
      "title": "Nightly Component Checks",
      "attempt": 1
@@ -665,11 +684,11 @@
     {
      "id": 50065615036,
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50065615036",
-     "status": "pending",
+     "status": "queued",
      "conclusion": null,
      "created_at": "2026-12-17T13:36:51Z",
      "run_started_at": "2026-12-17T13:36:51Z",
-     "updated_at": "2026-12-17T17:37:08Z",
+     "updated_at": "2026-12-19T20:31:40Z",
      "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
      "title": "Nightly Component Checks",
      "attempt": 1
@@ -691,20 +710,31 @@
     {
      "name": "SA placer seed sweep (CPU-only)",
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50488318629/job/155785192551",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-19T12:38:04Z",
      "started_at": "2026-12-19T12:38:10Z",
-     "runner": "GitHub Actions 1000029422"
+     "runner": "GitHub Actions 1000029422",
+     "outcome": "passed"
     },
     {
      "name": "runners / pick",
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50488318629/job/155785192868",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-19T12:38:04Z",
      "started_at": "2026-12-19T12:38:09Z",
-     "runner": "GitHub Actions 1000029423"
+     "runner": "GitHub Actions 1000029423",
+     "outcome": "passed"
+    },
+    {
+     "name": "Design checks on hardware (mobilenet, llama, yolo26n; npu2)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50488318629/job/155858932476",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-19T16:39:03Z",
+     "started_at": "2026-12-19T16:39:03Z",
+     "runner": null
     }
    ]
   },
