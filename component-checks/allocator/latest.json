@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "target": "allocator",
- "id": "50269228660",
- "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50269228660",
- "date": "2026-12-18T09:45:21+00:00",
+ "id": "50470183766",
+ "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50470183766",
+ "date": "2026-12-19T09:21:14+00:00",
  "commit": {
   "id": "452743a4b56983aae54a3bc040a1e229ba21165d",
   "url": "https://github.com/Xilinx/mlir-aie/commit/452743a4b56983aae54a3bc040a1e229ba21165d",
@@ -47,7 +47,7 @@
     "unit": "fraction"
    },
    "wall_s": {
-    "value": 173.2,
+    "value": 135.7,
     "unit": "s"
    }
   }
