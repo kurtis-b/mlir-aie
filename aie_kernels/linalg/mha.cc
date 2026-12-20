@@ -1153,11 +1153,28 @@ partial_softmax_tiles(T *__restrict S, bfloat16 *__restrict P,
     const auto pairs = fold_max(quads, quads, 2);
     const aie::vector<T, SM_ROWS> o =
         fold_max(pairs, pairs, 1).template extract<SM_ROWS>(0);
+#ifdef MHA_LAZY_RESCALE
+    // A row's running max holds until a block's beats it by more than
+    // MHA_LAZY_RESCALE (in scores: the caller's tau / scale), so its weights
+    // stay within 2^tau and most blocks rescale no row of O; the first block
+    // moves it from lowest. By max and equality: the same test as an
+    // aie::gt on these float vectors gave NaN on npu2 (AIE2P emulates float
+    // compares). Only this AIE2P path reads the flag. Written by Claude at
+    // Curt Bansil's request (kurtis-b/diffusion-app#5).
+    const auto held = prev.to_vector<T>();
+    const auto top = aie::max(lowest.template extract<SM_ROWS>(0), o);
+    const auto past = aie::max(
+        aie::sub(top, aie::broadcast<T, SM_ROWS>((T)MHA_LAZY_RESCALE)), held);
+    const auto m =
+        aie::select(kept.to_vector<T>(),
+                    aie::select(top, held, aie::eq(past, held)), live(g));
+#else
     const auto m =
         aie::select(kept.to_vector<T>(),
                     aie::max(aie::max(lowest.template extract<SM_ROWS>(0), o),
                              prev.to_vector<T>()),
                     live(g));
+#endif
     aie::store_v(m_new + g,
                  aie::accum<accfloat, SM_ROWS>(m).to_vector<float>());
     if constexpr (!f32)
