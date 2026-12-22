@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "target": "allocator",
- "id": "50783326652",
- "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50783326652",
- "date": "2026-12-21T10:45:20+00:00",
+ "id": "51033262297",
+ "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/51033262297",
+ "date": "2026-12-22T10:23:43+00:00",
  "commit": {
   "id": "452743a4b56983aae54a3bc040a1e229ba21165d",
   "url": "https://github.com/Xilinx/mlir-aie/commit/452743a4b56983aae54a3bc040a1e229ba21165d",
@@ -12,11 +12,11 @@
  },
  "event": "schedule",
  "pmode": null,
- "device": "AMD EPYC 7763 64-Core Processor",
+ "device": "Intel(R) Xeon(R) 6975P-C",
  "device_raw": null,
  "provenance": {
   "commit": "452743a4b5",
-  "cpu": "AMD EPYC 7763 64-Core Processor"
+  "cpu": "Intel(R) Xeon(R) 6975P-C"
  },
  "sane": true,
  "published": true,
@@ -47,7 +47,7 @@
     "unit": "fraction"
    },
    "wall_s": {
-    "value": 194.4,
+    "value": 174.2,
     "unit": "s"
    }
   }
@@ -102,7 +102,7 @@
   {
    "name": "stress",
    "ok": true,
-   "detail": "300/300 placed in 0.1s (max 30s)"
+   "detail": "300/300 placed in 0.0s (max 30s)"
   }
  ]
 }
