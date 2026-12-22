@@ -65,6 +65,34 @@
    "exitstatus": 0,
    "failed": [],
    "truncated": []
+  },
+  {
+   "schema": 1,
+   "target": "sa-placer",
+   "id": "50302092928",
+   "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50302092928",
+   "date": "2026-12-18T13:10:18+00:00",
+   "commit": {
+    "id": "452743a4b56983aae54a3bc040a1e229ba21165d",
+    "url": "https://github.com/Xilinx/mlir-aie/commit/452743a4b56983aae54a3bc040a1e229ba21165d",
+    "message": "[AIEX] Name the parameter in the offset-multiple remark, not print it (#4213)",
+    "timestamp": "2026-12-16T00:56:28Z"
+   },
+   "event": "schedule",
+   "pmode": null,
+   "device": "Intel(R) Xeon(R) 6975P-C",
+   "device_raw": null,
+   "provenance": {
+    "commit": "452743a4b5",
+    "fixtures": "9b6b41d42657",
+    "cpu": "Intel(R) Xeon(R) 6975P-C"
+   },
+   "sane": true,
+   "published": true,
+   "n_rows": 12,
+   "exitstatus": 0,
+   "failed": [],
+   "truncated": []
   }
  ]
 }
