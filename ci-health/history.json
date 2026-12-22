@@ -312,8 +312,8 @@
      "main": 1.0,
      "pull_requests": null,
      "flaky": null,
-     "minutes_median": 23.2,
-     "queued_median": 0.1
+     "minutes_median": 21.6,
+     "queued_median": 0.0
     },
     "lintAndFormat.yml": {
      "main": null,
