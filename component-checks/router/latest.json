@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "target": "router",
- "id": "51566536429",
- "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/51566536429",
- "date": "2026-12-24T10:33:26+00:00",
+ "id": "51772318990",
+ "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/51772318990",
+ "date": "2026-12-25T10:42:51+00:00",
  "commit": {
   "id": "452743a4b56983aae54a3bc040a1e229ba21165d",
   "url": "https://github.com/Xilinx/mlir-aie/commit/452743a4b56983aae54a3bc040a1e229ba21165d",
@@ -12,11 +12,11 @@
  },
  "event": "schedule",
  "pmode": null,
- "device": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "device": "AMD EPYC 9V45 96-Core Processor",
  "device_raw": null,
  "provenance": {
   "commit": "452743a4b5",
-  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz"
+  "cpu": "AMD EPYC 9V45 96-Core Processor"
  },
  "sane": true,
  "published": true,
@@ -39,19 +39,19 @@
     "unit": "routings"
    },
    "hop_ratio": {
-    "value": 1.0157,
+    "value": 1.0186,
     "unit": "\u00d7"
    },
    "amsels_per_design": {
-    "value": 14.494,
+    "value": 15.512,
     "unit": "amsels"
    },
    "ms_per_design": {
-    "value": 8.52,
+    "value": 8.96,
     "unit": "ms"
    },
    "strict_misses": {
-    "value": 3,
+    "value": 0,
     "unit": "designs"
    },
    "failed_mutations": {
@@ -77,19 +77,19 @@
     "unit": "routings"
    },
    "hop_ratio": {
-    "value": 1.0159,
+    "value": 1.0187,
     "unit": "\u00d7"
    },
    "amsels_per_design": {
-    "value": 14.695,
+    "value": 15.617,
     "unit": "amsels"
    },
    "ms_per_design": {
-    "value": 19.41,
+    "value": 16.5,
     "unit": "ms"
    },
    "strict_misses": {
-    "value": 3,
+    "value": 1,
     "unit": "designs"
    },
    "failed_mutations": {
@@ -115,19 +115,19 @@
     "unit": "routings"
    },
    "hop_ratio": {
-    "value": 1.0146,
+    "value": 1.016,
     "unit": "\u00d7"
    },
    "amsels_per_design": {
-    "value": 18.102,
+    "value": 17.632,
     "unit": "amsels"
    },
    "ms_per_design": {
-    "value": 184.32,
+    "value": 255.11,
     "unit": "ms"
    },
    "strict_misses": {
-    "value": 19,
+    "value": 0,
     "unit": "designs"
    },
    "failed_mutations": {
@@ -150,7 +150,7 @@
   {
    "device": "npu1",
    "run": "properties",
-   "first_seed": 208110000,
+   "first_seed": 208120000,
    "seeds": 2000,
    "partial": false,
    "seeds_done": 2000,
@@ -159,33 +159,33 @@
   {
    "device": "npu1",
    "run": "hops-on",
-   "first_seed": 208110000,
+   "first_seed": 208120000,
    "seeds": 400,
    "partial": false,
    "seeds_done": 400,
-   "killed": 1911,
+   "killed": 1971,
    "survived": 0,
    "failures": 0,
-   "strict_misses": 1,
+   "strict_misses": 0,
    "why": []
   },
   {
    "device": "npu1",
    "run": "hops-off",
-   "first_seed": 208110000,
+   "first_seed": 208120000,
    "seeds": 400,
    "partial": false,
    "seeds_done": 400,
-   "killed": 1904,
+   "killed": 1958,
    "survived": 0,
    "failures": 0,
-   "strict_misses": 1,
+   "strict_misses": 0,
    "why": []
   },
   {
    "device": "npu2",
    "run": "properties",
-   "first_seed": 208110000,
+   "first_seed": 208120000,
    "seeds": 2000,
    "partial": false,
    "seeds_done": 2000,
@@ -194,33 +194,33 @@
   {
    "device": "npu2",
    "run": "hops-on",
-   "first_seed": 208110000,
+   "first_seed": 208120000,
    "seeds": 400,
    "partial": false,
    "seeds_done": 400,
-   "killed": 1929,
+   "killed": 1936,
    "survived": 0,
    "failures": 0,
-   "strict_misses": 1,
+   "strict_misses": 0,
    "why": []
   },
   {
    "device": "npu2",
    "run": "hops-off",
-   "first_seed": 208110000,
+   "first_seed": 208120000,
    "seeds": 400,
    "partial": false,
    "seeds_done": 400,
-   "killed": 1920,
+   "killed": 1924,
    "survived": 0,
    "failures": 0,
-   "strict_misses": 1,
+   "strict_misses": 0,
    "why": []
   },
   {
    "device": "xcvc1902",
    "run": "properties",
-   "first_seed": 208110000,
+   "first_seed": 208120000,
    "seeds": 500,
    "partial": false,
    "seeds_done": 500,
@@ -229,27 +229,27 @@
   {
    "device": "xcvc1902",
    "run": "hops-on",
-   "first_seed": 208110000,
+   "first_seed": 208120000,
    "seeds": 100,
    "partial": false,
    "seeds_done": 100,
-   "killed": 441,
+   "killed": 395,
    "survived": 0,
    "failures": 0,
-   "strict_misses": 9,
+   "strict_misses": 0,
    "why": []
   },
   {
    "device": "xcvc1902",
    "run": "hops-off",
-   "first_seed": 208110000,
+   "first_seed": 208120000,
    "seeds": 100,
    "partial": false,
    "seeds_done": 100,
-   "killed": 440,
+   "killed": 394,
    "survived": 0,
    "failures": 0,
-   "strict_misses": 9,
+   "strict_misses": 0,
    "why": []
   }
  ]
