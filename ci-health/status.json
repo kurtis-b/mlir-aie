@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-28T07:29:04+00:00",
+ "generated_at": "2026-12-28T23:02:07+00:00",
  "repo": "kurtis-b/mlir-aie",
  "window_days": 14,
  "critical": [
@@ -10,7 +10,7 @@
    "every": 24,
    "legs": true,
    "why": "lit and IRON tests on npu1 and npu2; the only hardware test of main",
-   "runs": 12,
+   "runs": 13,
    "main": {
     "passed": 0,
     "failed": 0,
@@ -311,9 +311,9 @@
     "rate": null
    },
    "flaky": {
-    "commits": 0,
+    "commits": 1,
     "flaky": 0,
-    "rate": null
+    "rate": 0.0
    },
    "minutes_median": null,
    "minutes_p90": null,
@@ -325,7 +325,7 @@
    "every": 24,
    "legs": true,
    "why": "the same on a Windows Strix Halo machine",
-   "runs": 12,
+   "runs": 13,
    "main": {
     "passed": 0,
     "failed": 0,
@@ -576,9 +576,9 @@
     "rate": null
    },
    "flaky": {
-    "commits": 0,
+    "commits": 1,
     "flaky": 0,
-    "rate": null
+    "rate": 0.0
    },
    "minutes_median": null,
    "minutes_p90": null,
@@ -590,7 +590,7 @@
    "every": 24,
    "legs": false,
    "why": "compilers, assertions and RTTI on Linux and Windows",
-   "runs": 12,
+   "runs": 13,
    "main": {
     "passed": 12,
     "failed": 0,
@@ -847,9 +847,9 @@
     "rate": null
    },
    "flaky": {
-    "commits": 0,
+    "commits": 1,
     "flaky": 0,
-    "rate": null
+    "rate": 0.0
    },
    "minutes_median": 12.4,
    "minutes_p90": 31.5,
@@ -861,7 +861,7 @@
    "every": 24,
    "legs": false,
    "why": "the tests on each supported Python",
-   "runs": 12,
+   "runs": 13,
    "main": {
     "passed": 12,
     "failed": 0,
@@ -1118,9 +1118,9 @@
     "rate": null
    },
    "flaky": {
-    "commits": 0,
+    "commits": 1,
     "flaky": 0,
-    "rate": null
+    "rate": 0.0
    },
    "minutes_median": 21.3,
    "minutes_p90": 27.9,
@@ -1132,7 +1132,7 @@
    "every": 24,
    "legs": false,
    "why": "clang-tidy, pyright and the docs checks",
-   "runs": 0,
+   "runs": 1,
    "main": {
     "passed": 0,
     "failed": 0,
@@ -1157,9 +1157,9 @@
     "rate": null
    },
    "flaky": {
-    "commits": 0,
+    "commits": 1,
     "flaky": 0,
-    "rate": null
+    "rate": 0.0
    },
    "minutes_median": null,
    "minutes_p90": null,
@@ -1170,7 +1170,7 @@
   "merged": 0,
   "hours_median": null,
   "hours_p90": null,
-  "open": 1,
+  "open": 2,
   "open_drafts": 0,
   "open_over_30_days": 1
  },
@@ -1182,6 +1182,18 @@
    "legs": true,
    "why": "the Kernels section's numbers; a leg that found no runner publishes nothing",
    "runs": [
+    {
+     "id": 52322385038,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52322385038",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-28T15:08:01Z",
+     "run_started_at": "2026-12-28T15:08:01Z",
+     "updated_at": "2026-12-28T19:08:44Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Nightly Kernel Checks on Ryzen AI",
+     "attempt": 1
+    },
     {
      "id": 52107817043,
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52107817043",
@@ -1313,47 +1325,35 @@
      "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
-    },
-    {
-     "id": 49846628592,
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49846628592",
-     "status": "completed",
-     "conclusion": "cancelled",
-     "created_at": "2026-12-16T16:29:26Z",
-     "run_started_at": "2026-12-16T16:29:26Z",
-     "updated_at": "2026-12-17T20:31:20Z",
-     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
-     "title": "Nightly Kernel Checks on Ryzen AI",
-     "attempt": 1
     }
    ],
    "jobs": [
     {
      "name": "runners / pick",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52107817043/job/161123589196",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52322385038/job/161820154396",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T12:22:08Z",
-     "started_at": "2026-12-27T12:22:14Z",
-     "runner": "GitHub Actions 1000029939",
+     "created_at": "2026-12-28T15:08:02Z",
+     "started_at": "2026-12-28T15:08:16Z",
+     "runner": "GitHub Actions 1000030003",
      "outcome": "passed"
     },
     {
      "name": "Kernel checks (aie2-4col)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52107817043/job/161216812009",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52322385038/job/161967375864",
      "status": "queued",
      "conclusion": null,
-     "created_at": "2026-12-27T16:22:38Z",
-     "started_at": "2026-12-27T16:22:38Z",
+     "created_at": "2026-12-28T19:08:44Z",
+     "started_at": "2026-12-28T19:08:44Z",
      "runner": ""
     },
     {
      "name": "Kernel checks (aie2p-8col)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52107817043/job/161216812366",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52322385038/job/161967377189",
      "status": "pending",
      "conclusion": null,
-     "created_at": "2026-12-27T16:22:38Z",
-     "started_at": "2026-12-27T16:22:38Z",
+     "created_at": "2026-12-28T19:08:44Z",
+     "started_at": "2026-12-28T19:08:44Z",
      "runner": null
     }
    ]
@@ -1365,6 +1365,18 @@
    "legs": true,
    "why": "the Performance and Placement sections' numbers",
    "runs": [
+    {
+     "id": 52343427247,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52343427247",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-28T17:04:41Z",
+     "run_started_at": "2026-12-28T17:04:41Z",
+     "updated_at": "2026-12-28T21:05:44Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Nightly Component Checks",
+     "attempt": 1
+    },
     {
      "id": 52117959436,
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52117959436",
@@ -1496,48 +1508,36 @@
      "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
      "title": "Nightly Component Checks",
      "attempt": 1
-    },
-    {
-     "id": 49859418831,
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/49859418831",
-     "status": "completed",
-     "conclusion": "cancelled",
-     "created_at": "2026-12-16T17:27:57Z",
-     "run_started_at": "2026-12-16T17:27:57Z",
-     "updated_at": "2026-12-18T20:31:19Z",
-     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
-     "title": "Nightly Component Checks",
-     "attempt": 1
     }
    ],
    "jobs": [
     {
      "name": "SA placer seed sweep (CPU-only)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52117959436/job/161155885996",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52343427247/job/161892350631",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T13:48:02Z",
-     "started_at": "2026-12-27T13:48:07Z",
-     "runner": "GitHub Actions 1000029940",
+     "created_at": "2026-12-28T17:04:42Z",
+     "started_at": "2026-12-28T17:05:03Z",
+     "runner": "GitHub Actions 1000030004",
      "outcome": "passed"
     },
     {
      "name": "runners / pick",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52117959436/job/161155886195",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52343427247/job/161892351183",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T13:48:02Z",
-     "started_at": "2026-12-27T13:48:10Z",
-     "runner": "GitHub Actions 1000029941",
+     "created_at": "2026-12-28T17:04:42Z",
+     "started_at": "2026-12-28T17:05:00Z",
+     "runner": "GitHub Actions 1000030005",
      "outcome": "passed"
     },
     {
      "name": "Design checks on hardware (mobilenet, llama, yolo26n; npu2)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52117959436/job/161250800252",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52343427247/job/162036493221",
      "status": "pending",
      "conclusion": null,
-     "created_at": "2026-12-27T17:48:44Z",
-     "started_at": "2026-12-27T17:48:44Z",
+     "created_at": "2026-12-28T21:05:44Z",
+     "started_at": "2026-12-28T21:05:44Z",
      "runner": null
     }
    ]
@@ -1549,6 +1549,18 @@
    "legs": true,
    "why": "the buffer allocator and the packet router against their models at many times check-aie's scale; the Routing and Placement sections' numbers",
    "runs": [
+    {
+     "id": 52287800866,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-28T11:43:14Z",
+     "run_started_at": "2026-12-28T11:43:14Z",
+     "updated_at": "2026-12-28T12:28:03Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Model-based tests",
+     "attempt": 1
+    },
     {
      "id": 52094787612,
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612",
@@ -1685,122 +1697,122 @@
    "jobs": [
     {
      "name": "Build, allocator and router lit tests",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161081720420",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161703572035",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T10:26:48Z",
-     "started_at": "2026-12-27T10:27:06Z",
-     "runner": "GitHub Actions 1000029910",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router hops-on, npu2",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161084823832",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:35:16Z",
-     "started_at": "2026-12-27T10:35:23Z",
-     "runner": "GitHub Actions 1000029917",
+     "created_at": "2026-12-28T11:43:15Z",
+     "started_at": "2026-12-28T11:43:22Z",
+     "runner": "GitHub Actions 1000029975",
      "outcome": "passed"
     },
     {
      "name": "Router properties, npu2",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161084823857",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161719044307",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T10:35:16Z",
-     "started_at": "2026-12-27T10:35:25Z",
-     "runner": "GitHub Actions 1000029918",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router properties, npu1",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161084823859",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:35:16Z",
-     "started_at": "2026-12-27T10:35:33Z",
-     "runner": "GitHub Actions 1000029915",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router properties, xcvc1902",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161084823861",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:35:16Z",
-     "started_at": "2026-12-27T10:35:22Z",
-     "runner": "GitHub Actions 1000029914",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router hops-off, npu2",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161084823865",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:35:16Z",
-     "started_at": "2026-12-27T10:35:22Z",
-     "runner": "GitHub Actions 1000029912",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router hops-off, npu1",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161084823868",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:35:16Z",
-     "started_at": "2026-12-27T10:35:21Z",
-     "runner": "GitHub Actions 1000029911",
+     "created_at": "2026-12-28T12:12:54Z",
+     "started_at": "2026-12-28T12:12:59Z",
+     "runner": "GitHub Actions 1000029980",
      "outcome": "passed"
     },
     {
      "name": "Router hops-on, npu1",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161084823881",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161719044366",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T10:35:16Z",
-     "started_at": "2026-12-27T10:35:23Z",
-     "runner": "GitHub Actions 1000029913",
+     "created_at": "2026-12-28T12:12:54Z",
+     "started_at": "2026-12-28T12:13:00Z",
+     "runner": "GitHub Actions 1000029981",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router hops-off, npu1",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161719044376",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-28T12:12:54Z",
+     "started_at": "2026-12-28T12:13:01Z",
+     "runner": "GitHub Actions 1000029976",
      "outcome": "passed"
     },
     {
      "name": "Router hops-on, xcvc1902",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161084824006",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161719044414",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-28T12:12:54Z",
+     "started_at": "2026-12-28T12:12:59Z",
+     "runner": "GitHub Actions 1000029983",
+     "outcome": "failed"
+    },
+    {
+     "name": "Router properties, npu1",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161719044474",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T10:35:16Z",
-     "started_at": "2026-12-27T10:35:23Z",
-     "runner": "GitHub Actions 1000029916",
+     "created_at": "2026-12-28T12:12:54Z",
+     "started_at": "2026-12-28T12:13:01Z",
+     "runner": "GitHub Actions 1000029977",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router hops-on, npu2",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161719044521",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-28T12:12:54Z",
+     "started_at": "2026-12-28T12:13:00Z",
+     "runner": "GitHub Actions 1000029979",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router properties, xcvc1902",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161719044530",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-28T12:12:54Z",
+     "started_at": "2026-12-28T12:13:11Z",
+     "runner": "GitHub Actions 1000029982",
      "outcome": "passed"
     },
     {
      "name": "Router hops-off, xcvc1902",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161084824066",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161719044535",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-28T12:12:54Z",
+     "started_at": "2026-12-28T12:13:01Z",
+     "runner": "GitHub Actions 1000029978",
+     "outcome": "failed"
+    },
+    {
+     "name": "Router hops-off, npu2",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161719044650",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T10:35:16Z",
-     "started_at": "2026-12-27T10:35:33Z",
-     "runner": "GitHub Actions 1000029919",
+     "created_at": "2026-12-28T12:12:54Z",
+     "started_at": "2026-12-28T12:12:59Z",
+     "runner": "GitHub Actions 1000029984",
      "outcome": "passed"
     },
     {
      "name": "Collect results",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161089584423",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161726995599",
      "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:48:34Z",
-     "started_at": "2026-12-27T10:48:41Z",
-     "runner": "GitHub Actions 1000029936",
-     "outcome": "passed"
+     "conclusion": "failure",
+     "created_at": "2026-12-28T12:27:22Z",
+     "started_at": "2026-12-28T12:27:30Z",
+     "runner": "GitHub Actions 1000029985",
+     "outcome": "failed"
     },
     {
      "name": "publish",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52094787612/job/161089690484",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52287800866/job/161727162149",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T10:48:52Z",
-     "started_at": "2026-12-27T10:48:57Z",
-     "runner": "GitHub Actions 1000029937",
+     "created_at": "2026-12-28T12:27:41Z",
+     "started_at": "2026-12-28T12:27:46Z",
+     "runner": "GitHub Actions 1000029986",
      "outcome": "passed"
     }
    ]
@@ -1813,13 +1825,25 @@
    "why": "refreshes the latest-wheels releases users install from",
    "runs": [
     {
-     "id": 52097069992,
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992",
+     "id": 52296387124,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124",
      "status": "queued",
      "conclusion": null,
+     "created_at": "2026-12-28T12:36:49Z",
+     "run_started_at": "2026-12-28T12:36:49Z",
+     "updated_at": "2026-12-28T12:49:53Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 52097069992,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992",
+     "status": "completed",
+     "conclusion": "failure",
      "created_at": "2026-12-27T10:47:10Z",
      "run_started_at": "2026-12-27T10:47:10Z",
-     "updated_at": "2026-12-27T11:02:14Z",
+     "updated_at": "2026-12-28T11:02:15Z",
      "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
      "title": "Publish Ryzen AI wheels",
      "attempt": 1
@@ -1943,198 +1967,186 @@
      "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
      "title": "Publish Ryzen AI wheels",
      "attempt": 1
-    },
-    {
-     "id": 30687779939,
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/30687779939",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-08-01T06:27:36Z",
-     "run_started_at": "2026-08-01T06:27:36Z",
-     "updated_at": "2026-12-12T18:44:37Z",
-     "head_sha": "91692b3546f1ad93a46c7228647f443f19dc58be",
-     "title": "Publish Ryzen AI wheels",
-     "attempt": 1
     }
    ],
    "jobs": [
     {
      "name": "Build Linux wheels / Build and upload mlir_aie wheel (Linux 3.12 RTTI ON)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096249",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123153",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-27T10:47:11Z",
-     "started_at": "2026-12-27T10:47:19Z",
-     "runner": "GitHub Actions 1000029920",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:55Z",
+     "runner": "GitHub Actions 1000029993",
      "outcome": "failed"
     },
     {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.11, OFF)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096467",
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123552",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:14Z",
-     "runner": "GitHub Actions 1000029927",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:52Z",
+     "runner": "GitHub Actions 1000029988",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.11, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123591",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:55Z",
+     "runner": "GitHub Actions 1000029995",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123602",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:52Z",
+     "runner": "GitHub Actions 1000029992",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheel (Windows 3.13 RTTI ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123609",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:52Z",
+     "runner": "GitHub Actions 1000029987",
      "outcome": "passed"
     },
     {
      "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.12, ON)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096502",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123610",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:13Z",
-     "runner": "GitHub Actions 1000029925",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:52Z",
+     "runner": "GitHub Actions 1000029991",
      "outcome": "passed"
     },
     {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.11, ON)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096511",
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.13, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123620",
      "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:13Z",
-     "runner": "GitHub Actions 1000029928",
-     "outcome": "passed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, ON)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096532",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:14Z",
-     "runner": "GitHub Actions 1000029929",
-     "outcome": "passed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, OFF)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096564",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:14Z",
-     "runner": "GitHub Actions 1000029926",
-     "outcome": "passed"
+     "conclusion": "failure",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:56Z",
+     "runner": "GitHub Actions 1000029999",
+     "outcome": "failed"
     },
     {
      "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.13, OFF)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096593",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123629",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:30Z",
-     "runner": "GitHub Actions 1000029922",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:56Z",
+     "runner": "GitHub Actions 1000029996",
      "outcome": "failed"
     },
     {
      "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.14, ON)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096610",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123634",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:17Z",
-     "runner": "GitHub Actions 1000029933",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:56Z",
+     "runner": "GitHub Actions 1000029997",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.12, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123697",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:55Z",
+     "runner": "GitHub Actions 1000030002",
      "outcome": "failed"
     },
     {
      "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.11, OFF)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096646",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123704",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:17Z",
-     "runner": "GitHub Actions 1000029921",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheel (Windows 3.13 RTTI ON)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096681",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:14Z",
-     "runner": "GitHub Actions 1000029930",
-     "outcome": "passed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.13, OFF)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096693",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:13Z",
-     "runner": "GitHub Actions 1000029932",
-     "outcome": "passed"
-    },
-    {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.12, OFF)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096767",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:17Z",
-     "runner": "GitHub Actions 1000029923",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:55Z",
+     "runner": "GitHub Actions 1000029994",
      "outcome": "failed"
     },
     {
      "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.12, OFF)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096770",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123721",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:14Z",
-     "runner": "GitHub Actions 1000029931",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:52Z",
+     "runner": "GitHub Actions 1000029990",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.13, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123775",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:52Z",
+     "runner": "GitHub Actions 1000029989",
      "outcome": "passed"
     },
     {
      "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.14, OFF)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096825",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123806",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:18Z",
-     "runner": "GitHub Actions 1000029935",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:55Z",
+     "runner": "GitHub Actions 1000029998",
      "outcome": "failed"
     },
     {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.13, ON)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096849",
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.11, OFF)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123885",
      "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:18Z",
-     "runner": "GitHub Actions 1000029934",
-     "outcome": "failed"
+     "conclusion": "success",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:52Z",
+     "runner": "GitHub Actions 1000030000",
+     "outcome": "passed"
     },
     {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.11, ON)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089096878",
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.11, ON)",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161732123958",
      "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-27T10:47:12Z",
-     "started_at": "2026-12-27T10:47:17Z",
-     "runner": "GitHub Actions 1000029924",
-     "outcome": "failed"
+     "conclusion": "success",
+     "created_at": "2026-12-28T12:36:49Z",
+     "started_at": "2026-12-28T12:36:52Z",
+     "runner": "GitHub Actions 1000030001",
+     "outcome": "passed"
     },
     {
      "name": "Build Linux wheels / Smoke-Test Wheel on Ryzen AI",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161089755629",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161734096974",
      "status": "completed",
      "conclusion": "skipped",
-     "created_at": "2026-12-27T10:49:03Z",
-     "started_at": "2026-12-27T10:49:03Z",
+     "created_at": "2026-12-28T12:40:29Z",
+     "started_at": "2026-12-28T12:40:29Z",
      "runner": null,
      "outcome": "passed"
     },
     {
      "name": "Build Windows wheels / Smoke-Test Wheel on Ryzen AI (Windows)",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52097069992/job/161094338683",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52296387124/job/161739187440",
      "status": "queued",
      "conclusion": null,
-     "created_at": "2026-12-27T11:02:14Z",
-     "started_at": "2026-12-27T11:02:14Z",
+     "created_at": "2026-12-28T12:49:53Z",
+     "started_at": "2026-12-28T12:49:53Z",
      "runner": ""
     }
    ]
@@ -2606,6 +2618,18 @@
    "why": "coverage, check-aie under ASan, UBSan and TSan, CodeQL C++ and clang-tidy over every file: the Code health section's numbers",
    "runs": [
     {
+     "id": 52270639151,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52270639151",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-28T09:55:34Z",
+     "run_started_at": "2026-12-28T09:55:34Z",
+     "updated_at": "2026-12-28T11:25:12Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Code health",
+     "attempt": 1
+    },
+    {
      "id": 52084689344,
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52084689344",
      "status": "completed",
@@ -2740,53 +2764,53 @@
    ],
    "jobs": [
     {
-     "name": "check-aie under ASan and UBSan",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52084689344/job/161049359175",
+     "name": "clang-tidy, every file",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52270639151/job/161646492448",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T08:57:58Z",
-     "started_at": "2026-12-27T08:58:04Z",
-     "runner": "GitHub Actions 1000029906",
-     "outcome": "passed"
-    },
-    {
-     "name": "check-aie under TSan",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52084689344/job/161049359380",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T08:57:58Z",
-     "started_at": "2026-12-27T08:58:05Z",
-     "runner": "GitHub Actions 1000029907",
+     "created_at": "2026-12-28T09:55:34Z",
+     "started_at": "2026-12-28T09:55:51Z",
+     "runner": "GitHub Actions 1000029970",
      "outcome": "passed"
     },
     {
      "name": "coverage / C/C++ test code coverage",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52084689344/job/161049359459",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52270639151/job/161646492856",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-27T08:57:58Z",
-     "started_at": "2026-12-27T08:58:04Z",
-     "runner": "GitHub Actions 1000029909",
+     "created_at": "2026-12-28T09:55:34Z",
+     "started_at": "2026-12-28T09:55:40Z",
+     "runner": "GitHub Actions 1000029973",
      "outcome": "failed"
     },
     {
-     "name": "clang-tidy, every file",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52084689344/job/161049359548",
+     "name": "check-aie under TSan",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52270639151/job/161646492890",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T08:57:58Z",
-     "started_at": "2026-12-27T08:58:25Z",
-     "runner": "GitHub Actions 1000029908",
+     "created_at": "2026-12-28T09:55:34Z",
+     "started_at": "2026-12-28T09:55:41Z",
+     "runner": "GitHub Actions 1000029971",
+     "outcome": "passed"
+    },
+    {
+     "name": "check-aie under ASan and UBSan",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52270639151/job/161646492969",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-28T09:55:34Z",
+     "started_at": "2026-12-28T09:55:40Z",
+     "runner": "GitHub Actions 1000029972",
      "outcome": "passed"
     },
     {
      "name": "publish",
-     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52084689344/job/161094937839",
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52270639151/job/161693964852",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-27T11:03:55Z",
-     "started_at": "2026-12-27T11:04:13Z",
-     "runner": "GitHub Actions 1000029938",
+     "created_at": "2026-12-28T11:24:52Z",
+     "started_at": "2026-12-28T11:24:57Z",
+     "runner": "GitHub Actions 1000029974",
      "outcome": "passed"
     }
    ]
@@ -2890,6 +2914,18 @@
    "every": 168,
    "why": "opens the Peano bump pull request each Monday",
    "runs": [
+    {
+     "id": 52355659890,
+     "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52355659890",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-28T18:13:50Z",
+     "run_started_at": "2026-12-28T18:13:50Z",
+     "updated_at": "2026-12-28T18:14:13Z",
+     "head_sha": "452743a4b56983aae54a3bc040a1e229ba21165d",
+     "title": "Update Peano Version",
+     "attempt": 1
+    },
     {
      "id": 50855773865,
      "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/50855773865",
