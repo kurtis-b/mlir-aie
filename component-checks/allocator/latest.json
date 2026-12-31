@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "target": "allocator",
- "id": "52734821208",
- "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52734821208",
- "date": "2026-12-30T10:52:45+00:00",
+ "id": "52953924664",
+ "url": "https://github.com/kurtis-b/mlir-aie/actions/runs/52953924664",
+ "date": "2026-12-31T11:10:19+00:00",
  "commit": {
   "id": "452743a4b56983aae54a3bc040a1e229ba21165d",
   "url": "https://github.com/Xilinx/mlir-aie/commit/452743a4b56983aae54a3bc040a1e229ba21165d",
@@ -12,11 +12,11 @@
  },
  "event": "schedule",
  "pmode": null,
- "device": "AMD EPYC 7763 64-Core Processor",
+ "device": "AMD EPYC 9V45 96-Core Processor",
  "device_raw": null,
  "provenance": {
   "commit": "452743a4b5",
-  "cpu": "AMD EPYC 7763 64-Core Processor"
+  "cpu": "AMD EPYC 9V45 96-Core Processor"
  },
  "sane": true,
  "published": true,
@@ -47,7 +47,7 @@
     "unit": "fraction"
    },
    "wall_s": {
-    "value": 144.2,
+    "value": 141.5,
     "unit": "s"
    }
   }
